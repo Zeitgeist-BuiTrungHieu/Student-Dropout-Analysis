@@ -1,2 +1,4 @@
-# Student-Dropout-Analysis
-Finding out why students give up education.
+# Student Dropout Analysis
+## Overview
+This project analyzes
+
